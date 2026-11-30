@@ -235,3 +235,7 @@ The current prototype uses the Python standard library and requires no paid APIs
 Copyright (c) 2026 **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 The NANO-BINARY concept, research framing, documentation, and original repository content are attributed to Aly Hussein Zopair as stated by the repository owner. This notice does not assert patentability, novelty, or ownership of third-party scientific methods or prior art. The project code and documentation are released under the MIT License; see [LICENSE](LICENSE).
+
+---
+
+**Ownership certificate:** [ZOP-2026-029](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-029) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
